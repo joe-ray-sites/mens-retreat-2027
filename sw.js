@@ -4,7 +4,7 @@
 // (root sw.js and publish/sw.js must stay byte-identical), or installed phones keep the old build.
 // The cache name is internal: never rename the "mr27-" prefix, that only orphans caches.
 // Never precache large media. YouTube videos and thumbnails are never cached.
-const CACHE = 'mr27-v1';
+const CACHE = 'mr27-v2';
 const PRECACHE = [
   "./",
   "index.html",
@@ -12,6 +12,8 @@ const PRECACHE = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/apple-touch-icon.png",
+  "assets/shield/shield.js",
+  "assets/shield/three.module.min.js",
   "assets/hero-dawn.webp",
   "assets/hero-dusk.webp",
   "assets/hero-night.webp"
